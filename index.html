@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amplify Agency by Darya</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #6E1C27; /* Deep Burgundy */
+      --secondary: #F5E6D3; /* Soft Sand */
+      --text: #333333; /* Graphite */
+      --accent: #D4A76A; /* Warm Gold */
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
+
+    body {
+      background-color: var(--secondary);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 2rem 4rem;
+      background-color: var(--secondary);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h1 {
+      font-family: 'Montserrat', sans-serif;
+      color: var(--primary);
+      font-size: 2rem;
+    }
+
+    header span {
+      color: var(--text);
+      font-style: italic;
+      margin-left: 0.5rem;
+    }
+
+    nav a {
+      margin-left: 2rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    section {
+      padding: 6rem 4rem;
+    }
+
+    .hero {
+      text-align: center;
+      background-color: var(--secondary);
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      color: var(--primary);
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin: 1rem 0 2rem;
+    }
+
+    .cta-btn {
+      background-color: var(--accent);
+      color: #fff;
+      padding: 1rem 2rem;
+      font-weight: 600;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .about img {
+      flex: 1 1 300px;
+      border-radius: 50%;
+      border: 4px solid var(--primary);
+    }
+
+    .about-text {
+      flex: 2 1 400px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .service-card {
+      background-color: #fff;
+      border-radius: 10px;
+      padding: 2rem;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    .service-card h3 {
+      color: var(--primary);
+      margin-bottom: 1rem;
+    }
+
+    .portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .portfolio img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .contact form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      max-width: 500px;
+      margin: auto;
+    }
+
+    .contact input, .contact textarea {
+      padding: 1rem;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+
+    .contact button {
+      background-color: var(--accent);
+      color: #fff;
+      padding: 1rem;
+      border: none;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .contact button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background-color: var(--secondary);
+      color: var(--text);
+      border-top: 1px solid var(--primary);
+    }
+
+    @media (max-width: 768px) {
+      .about { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>AMPLIFY AGENCY <span>by Darya</span></h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>We amplify your brand in social media</h2>
+    <p>Helping restaurants & beauty brands grow digitally and gain loyal audiences.</p>
+    <button class="cta-btn">Let's Grow Your Brand</button>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <img src="https://via.placeholder.com/300" alt="Darya Photo">
+    <div class="about-text">
+      <h2>About Us</h2>
+      <p>We are an international SMM agency helping restaurants and beauty brands grow digitally. Our team creates engaging content, manages social media, and tracks results to maximize your brand impact.</p>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services" id="services">
+    <div class="service-card">
+      <h3>Social Media Management</h3>
+      <p>Complete management of your social accounts with strategy and consistency.</p>
+    </div>
+    <div class="service-card">
+      <h3>Content Creation & Design</h3>
+      <p>Creating high-quality visuals and copy tailored to your audience.</p>
+    </div>
+    <div class="service-card">
+      <h3>Paid Advertising & Growth Strategy</h3>
+      <p>Running targeted campaigns and strategies to increase reach and engagement.</p>
+    </div>
+    <div class="service-card">
+      <h3>KPI & Analytics</h3>
+      <p>Tracking key metrics to ensure measurable growth and results.</p>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section class="portfolio" id="portfolio">
+    <img src="https://via.placeholder.com/400x300" alt="Case 1">
+    <img src="https://via.placeholder.com/400x300" alt="Case 2">
+    <img src="https://via.placeholder.com/400x300" alt="Case 3">
+    <img src="https://via.placeholder.com/400x300" alt="Case 4">
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <input type="text" placeholder="Company Name" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>AMPLIFY AGENCY by Darya</p>
+    <p>Email: info@amplifyagency.com | Phone: +123 456 789</p>
+  </footer>
+
+</body>
+</html>
